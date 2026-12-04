@@ -22,6 +22,8 @@ function getBearerToken()
 
 function verifyToken($conn, $userId, $token)
 {
+    
+    //echo $userId." ".$token;
     if ($userId <= 0 || empty($token)) {
         return false;
     }
